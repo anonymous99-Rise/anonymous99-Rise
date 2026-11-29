@@ -81,9 +81,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-71-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-239-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-133-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-287-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-71-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-239-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-133-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-71-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-11-28 05:27 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-11-29 04:31 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -95,9 +95,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── AI-Account-Toolkit (Python, pushed 2026-11-28) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
-    ├── ai-daily-newsletter (Python, pushed 2026-11-28) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
-    └── anonymous99-Rise (?, pushed 2026-11-28) — personal profile · anonymous99-Rise
+    ├── AI-Account-Toolkit (Python, pushed 2026-11-29) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
+    ├── ai-daily-newsletter (Python, pushed 2026-11-29) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
+    └── anonymous99-Rise (?, pushed 2026-11-29) — personal profile · anonymous99-Rise
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -115,10 +115,10 @@ motto : ship the agent you'd trust at 3am
 #### > Sploitus (exploits & CVEs)
 
 - `2026-12-05` · [Security Advisory Ivanti Endpoint Manager (EPM) May 2026 exploit](https://sploitus.com/exploit?id=IVANTI:39F643D7379EB957A047795166410B36&utm_source=rss&utm_medium=rss)
-- `2026-11-28` · [CVE-2025-48384-POC exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-FISHYYH-CVE-2025-48384-POC&utm_source=rss&utm_medium=rss)
-- `2026-11-28` · [birdguard-benchmark exploit](https://sploitus.com/exploit?id=4CF1E396-B2D8-5EF8-9F5A-5C6CCF066DB7&utm_source=rss&utm_medium=rss)
-- `2026-11-28` · [Exploit for CVE-2026-129245](https://sploitus.com/exploit?id=A9C806DD-A8E0-55FC-904B-DD67C37829DF&utm_source=rss&utm_medium=rss)
-- `2026-11-28` · [CVE-2025-24813-POC exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-AFFAPPLE-CVE-2025-24813-POC&utm_source=rss&utm_medium=rss)
+- `2026-11-29` · [CVE-2025-28346 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-SHUBHAM03007-CVE-2025-28346&utm_source=rss&utm_medium=rss)
+- `2026-11-29` · [CVE-2025-32463 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-0XAKARII-CVE-2025-32463&utm_source=rss&utm_medium=rss)
+- `2026-11-29` · [Awesome-CobaltStrike exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ZER0YU-AWESOME-COBALTSTRIKE&utm_source=rss&utm_medium=rss)
+- `2026-11-29` · [Apache-Solr-RCE-via-Velocity-template exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ALEWONG-APACHE-SOLR-RCE-VIA-VELOCITY-TEMPLATE&utm_source=rss&utm_medium=rss)
 
 #### > [steipete](https://steipete.me/rss.xml)
 
