@@ -80,9 +80,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-71-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-240-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-139-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-n/a-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-71-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-240-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-139-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-538-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-06 04:46 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-07 05:05 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -94,9 +94,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── AI-Account-Toolkit (Python, pushed 2026-12-06) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
-    ├── ai-daily-newsletter (Python, pushed 2026-12-06) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
-    └── anonymous99-Rise (?, pushed 2026-12-06) — personal profile · anonymous99-Rise
+    ├── AI-Account-Toolkit (Python, pushed 2026-12-07) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
+    ├── ai-daily-newsletter (Python, pushed 2026-12-07) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
+    └── anonymous99-Rise (?, pushed 2026-12-07) — personal profile · anonymous99-Rise
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -113,11 +113,11 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 #### > Sploitus (exploits & CVEs)
 
-- `2026-12-06` · [CVE-2026-5027 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-YAHIAHAMZA-CVE-2026-5027&utm_source=rss&utm_medium=rss)
-- `2026-12-06` · [nuclei-detections exploit](https://sploitus.com/exploit?id=C3E3728A-43DE-5313-8A48-95E380853F23&utm_source=rss&utm_medium=rss)
-- `2026-12-06` · [Invoke-SelfSignedWebRequest exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-0SM0S1Z-INVOKE-SELFSIGNEDWEBREQUEST&utm_source=rss&utm_medium=rss)
-- `2026-12-06` · [MOVEit-CVE-2023-34362 exploit](https://sploitus.com/exploit?id=KITPLOIT:TOOLS-GITHUB-ADITIBV-MOVEIT-CVE-2023-34362&utm_source=rss&utm_medium=rss)
-- `2026-12-06` · [Exploit for Path Equivalence in Apache Tomcat](https://sploitus.com/exploit?id=C3377110-0AC1-56D5-B35B-CE4854245A16&utm_source=rss&utm_medium=rss)
+- `2026-12-07` · [ascan exploit](https://sploitus.com/exploit?id=F8A9989B-2406-5C65-9CE5-E05DD46C7ADE&utm_source=rss&utm_medium=rss)
+- `2026-12-07` · [Exploit for CVE-2026-68548](https://sploitus.com/exploit?id=EBD50348-98C9-5F67-B488-178AA4261CBF&utm_source=rss&utm_medium=rss)
+- `2026-12-07` · [pwnkit exploit](https://sploitus.com/exploit?id=80EB9D45-9992-500E-8EC9-DBA4A21E1594&utm_source=rss&utm_medium=rss)
+- `2026-12-07` · [nodejsscan exploit](https://sploitus.com/exploit?id=KITPLOIT:2393613598511641260&utm_source=rss&utm_medium=rss)
+- `2026-12-07` · [dnscat2 exploit](https://sploitus.com/exploit?id=KITPLOIT:5613338793403704957&utm_source=rss&utm_medium=rss)
 
 #### > [steipete](https://steipete.me/rss.xml)
 
