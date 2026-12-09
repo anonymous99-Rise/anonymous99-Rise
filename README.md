@@ -80,9 +80,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-71-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-240-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-140-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-524-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-71-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-240-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-140-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-2289-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-08 08:57 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-09 08:28 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -94,9 +94,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── AI-Account-Toolkit (Python, pushed 2026-12-08) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
-    ├── ai-daily-newsletter (Python, pushed 2026-12-08) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
-    └── anonymous99-Rise (?, pushed 2026-12-08) — personal profile · anonymous99-Rise
+    ├── AI-Account-Toolkit (Python, pushed 2026-12-09) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
+    ├── ai-daily-newsletter (Python, pushed 2026-12-09) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
+    └── anonymous99-Rise (?, pushed 2026-12-09) — personal profile · anonymous99-Rise
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -113,11 +113,11 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 #### > Sploitus (exploits & CVEs)
 
-- `2026-12-08` · [Exploit for CVE-2026-52824](https://sploitus.com/exploit?id=8D9837B5-FF03-5C59-9398-A0EBFD83CF42&utm_source=rss&utm_medium=rss)
-- `2026-12-08` · [Exploit for Unrestricted Upload of File with Dangerous Type in Balb...](https://sploitus.com/exploit?id=AD21722C-43F7-5C41-8EA3-667A2AD388C7&utm_source=rss&utm_medium=rss)
-- `2026-12-08` · [Exploit for Incorrect Permission Assignment for Critical Resource i...](https://sploitus.com/exploit?id=15D0DEE3-93BE-55BC-A53D-FD9268707C8E&utm_source=rss&utm_medium=rss)
-- `2026-12-08` · [Exploit for CVE-2026-143147](https://sploitus.com/exploit?id=2F3575D6-FDAA-5A53-ACD9-B00D50BF7BBA&utm_source=rss&utm_medium=rss)
-- `2026-12-08` · [Vulners Software Audit exploit](https://sploitus.com/exploit?id=KS:SCANNER-VULNERS-SOFTWARE_AUDIT&utm_source=rss&utm_medium=rss)
+- `2026-12-09` · [Exploit for CVE-2026-142748](https://sploitus.com/exploit?id=1D9DB52D-6408-51F1-95DD-94C007E6E430&utm_source=rss&utm_medium=rss)
+- `2026-12-09` · [Exploit for Code Injection in Trueconf Trueconf_Server](https://sploitus.com/exploit?id=4450E83B-017D-5157-929E-81568A428FD4&utm_source=rss&utm_medium=rss)
+- `2026-12-09` · [Exploit for CVE-2026-142748](https://sploitus.com/exploit?id=361215EB-7AE3-58EC-990C-FF83933C5D72&utm_source=rss&utm_medium=rss)
+- `2026-12-09` · [Exploit for Deserialization of Untrusted Data in Qwik](https://sploitus.com/exploit?id=3673C53B-6351-5957-9AC8-A2C262EA84E5&utm_source=rss&utm_medium=rss)
+- `2026-12-09` · [Exploit for OS Command Injection in Wegia](https://sploitus.com/exploit?id=E9CDE44F-26C1-5F41-9186-017CD666897E&utm_source=rss&utm_medium=rss)
 
 #### > [steipete](https://steipete.me/rss.xml)
 
@@ -127,9 +127,9 @@ motto : ship the agent you'd trust at 3am
 
 #### > [trailofbits](https://blog.trailofbits.com/feed/)
 
+- `2026-12-08` · [A patching playbook built from 500+ merged fixes](https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/)
 - `2026-12-01` · [Answering your questions about Anthropic's lattice cryptography res...](https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/)
 - `2026-11-06` · [After Binance, check what your signing systems can approve](https://blog.trailofbits.com/2026/11/06/after-binance-check-what-your-signing-systems-can-approve/)
-- `2026-11-03` · [The cryptography behind electronic voting (and why paper ballots ar...](https://blog.trailofbits.com/2026/11/03/the-cryptography-behind-electronic-voting-and-why-paper-ballots-are-still-essential/)
 <!-- DYNAMIC:END -->
 
 ---
