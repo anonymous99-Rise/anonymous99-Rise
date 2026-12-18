@@ -79,9 +79,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-25-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-71-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-246-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-151-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-1039-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-25-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-71-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-246-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-151-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-889-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-17 03:51 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-18 03:06 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -93,9 +93,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── AI-Account-Toolkit (Python, pushed 2026-12-17) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
-    ├── ai-daily-newsletter (Python, pushed 2026-12-17) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
-    └── anonymous99-Rise (?, pushed 2026-12-17) — personal profile · anonymous99-Rise
+    ├── AI-Account-Toolkit (Python, pushed 2026-12-18) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
+    ├── ai-daily-newsletter (Python, pushed 2026-12-18) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
+    └── github_monitor (HTML, pushed 2026-12-18) — 实时监控github上新增的cve、自定义关键词、安全工具更新、大佬仓库监控，并多渠道推送通知
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -112,11 +112,11 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 #### > Sploitus (exploits & CVEs)
 
-- `2026-12-17` · [PHP-FPM Worker Exploitation Framework for Remote Code Execution](https://sploitus.com/exploit?id=EA2BE4FB-2331-5FEA-B234-D3CCD0DDC81F&utm_source=rss&utm_medium=rss)
-- `2026-12-17` · [NemesIIS Unauthenticated ASP.NET RCE Exploit for IIS](https://sploitus.com/exploit?id=C208957D-BCA7-59B2-A01D-E27A87EF0805&utm_source=rss&utm_medium=rss)
-- `2026-12-17` · [Nemesiis Exchange RCE exploit scripts for ports 443 and 444](https://sploitus.com/exploit?id=C1E057A0-B209-592C-9099-7202681F3B40&utm_source=rss&utm_medium=rss)
-- `2026-12-17` · [DirtyWrap kTLS-based local privilege escalation exploit](https://sploitus.com/exploit?id=E663F4E1-0BE8-5171-8B15-F4CA33926190&utm_source=rss&utm_medium=rss)
-- `2026-12-17` · [Android root installation kit with su binary and rootd daemon exploit](https://sploitus.com/exploit?id=FCC94534-4E69-5008-8580-807312240DC1&utm_source=rss&utm_medium=rss)
+- `2026-12-18` · [Minimal Python Script Spawning a Bash Shell exploit](https://sploitus.com/exploit?id=B5457E9B-9A69-51C6-BD77-4FB84B2F29E5&utm_source=rss&utm_medium=rss)
+- `2026-12-17` · [ipwnrecovery - Python 2 USB exploit toolkit for iOS device jailbrea...](https://sploitus.com/exploit?id=E58B2EC6-259B-5FDE-A8B0-C69800481DD6&utm_source=rss&utm_medium=rss)
+- `2026-12-17` · [Garmin DriveSmart 50 Exploit Payload Generator and Crash Analyzer](https://sploitus.com/exploit?id=DAF91AB7-ECAE-515D-BA52-C97E6FC36C77&utm_source=rss&utm_medium=rss)
+- `2026-12-17` · [GoldHEN PS4/PS5 browser-based jailbreak exploit chain](https://sploitus.com/exploit?id=76230B13-0321-5C88-ABB1-BC12E0F78AD9&utm_source=rss&utm_medium=rss)
+- `2026-12-17` · [PS4 14.04 kernel exploit chain with JIT spray and HRT primitives](https://sploitus.com/exploit?id=2ABBB246-0957-564D-8038-ADAFEB43201D&utm_source=rss&utm_medium=rss)
 
 #### > [steipete](https://steipete.me/rss.xml)
 
