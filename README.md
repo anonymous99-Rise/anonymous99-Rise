@@ -79,9 +79,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-25-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-71-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-246-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-151-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-889-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-25-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-71-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-246-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-151-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-521-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-18 03:06 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-19 03:00 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -93,9 +93,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── AI-Account-Toolkit (Python, pushed 2026-12-18) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
-    ├── ai-daily-newsletter (Python, pushed 2026-12-18) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
-    └── github_monitor (HTML, pushed 2026-12-18) — 实时监控github上新增的cve、自定义关键词、安全工具更新、大佬仓库监控，并多渠道推送通知
+    ├── AI-Account-Toolkit (Python, pushed 2026-12-19) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
+    ├── ai-daily-newsletter (Python, pushed 2026-12-19) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
+    └── github_monitor (HTML, pushed 2026-12-19) — 实时监控github上新增的cve、自定义关键词、安全工具更新、大佬仓库监控，并多渠道推送通知
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -112,11 +112,11 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 #### > Sploitus (exploits & CVEs)
 
-- `2026-12-18` · [Minimal Python Script Spawning a Bash Shell exploit](https://sploitus.com/exploit?id=B5457E9B-9A69-51C6-BD77-4FB84B2F29E5&utm_source=rss&utm_medium=rss)
-- `2026-12-17` · [ipwnrecovery - Python 2 USB exploit toolkit for iOS device jailbrea...](https://sploitus.com/exploit?id=E58B2EC6-259B-5FDE-A8B0-C69800481DD6&utm_source=rss&utm_medium=rss)
-- `2026-12-17` · [Garmin DriveSmart 50 Exploit Payload Generator and Crash Analyzer](https://sploitus.com/exploit?id=DAF91AB7-ECAE-515D-BA52-C97E6FC36C77&utm_source=rss&utm_medium=rss)
-- `2026-12-17` · [GoldHEN PS4/PS5 browser-based jailbreak exploit chain](https://sploitus.com/exploit?id=76230B13-0321-5C88-ABB1-BC12E0F78AD9&utm_source=rss&utm_medium=rss)
-- `2026-12-17` · [PS4 14.04 kernel exploit chain with JIT spray and HRT primitives](https://sploitus.com/exploit?id=2ABBB246-0957-564D-8038-ADAFEB43201D&utm_source=rss&utm_medium=rss)
+- `2026-12-19` · [Kingdee K3Cloud WCF Unauthenticated File Write RCE Exploit](https://sploitus.com/exploit?id=589CCB60-A2BF-5518-B397-941ACFD53F37&utm_source=rss&utm_medium=rss)
+- `2026-12-19` · [moto-abl-bufswap-unlock exploit](https://sploitus.com/exploit?id=F266B69B-F435-5F83-80D6-30173C8D1BBA&utm_source=rss&utm_medium=rss)
+- `2026-12-19` · [NemesIIS — IIS ASP.NET Web Shell Exploitation Tool in Python](https://sploitus.com/exploit?id=A5C92C8E-EC1C-5AE3-AF4D-BA5EF3217720&utm_source=rss&utm_medium=rss)
+- `2026-12-18` · [FLOWWEAVER Langflow CVE-2026-9198 RCE Exploit](https://sploitus.com/exploit?id=9D837835-DA1A-51B6-8E08-1565E981E588&utm_source=rss&utm_medium=rss)
+- `2026-12-18` · [MCPFORGE LiteLLM RCE Exploit Chain Tool](https://sploitus.com/exploit?id=B5FBFBEA-7527-5361-8AD6-D6FFB21C47FE&utm_source=rss&utm_medium=rss)
 
 #### > [steipete](https://steipete.me/rss.xml)
 
