@@ -66,10 +66,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 | | repo | what it does | lang |
 |---|---|---|---|
-| 🎯 | **[lab-equipment-quiz](https://github.com/anonymous99-Rise/lab-equipment-quiz)** | 实验室常用仪器设备操作考核（操作规范版） | `HTML` ⭐0 |
+| 🎯 | **[lab-equipment-quiz](https://github.com/anonymous99-Rise/lab-equipment-quiz)** | 实验室常用仪器设备操作考核（操作规范版） | `HTML` ⭐1 |
 | 🛰️ | **[artex-mcp](https://github.com/anonymous99-Rise/artex-mcp)** | MCP stdio server for ARTEX: 31 tools + 251 API routes, zero-depende… | `Go` ⭐0 |
 | 🔥 | **[superagent](https://github.com/anonymous99-Rise/superagent)** | SuperAgent · 本地主动式科研任务中心 | `Python` ⭐0 |
-| 🕸️ | **[yanyun-guide](https://github.com/anonymous99-Rise/yanyun-guide)** | 燕云十六声攻略站：主章/残章/奇遇/探游 + AI 攻略助手 | `TypeScript` ⭐1 |
 <!-- DYNAMIC:END -->
 
 ---
@@ -79,9 +78,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-23-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-72-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-247-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-155-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-201-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-72-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-248-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-157-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-393-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-27 03:20 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-28 03:50 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -93,9 +92,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── AI-Account-Toolkit (Python, pushed 2026-12-27) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
-    ├── ai-daily-newsletter (Python, pushed 2026-12-27) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
-    └── anonymous99-Rise (?, pushed 2026-12-27) — personal profile · anonymous99-Rise
+    ├── multi-CyberSecurity (Python, pushed 2026-12-28) — no description
+    ├── AI-Account-Toolkit (Python, pushed 2026-12-28) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
+    └── ai-daily-newsletter (Python, pushed 2026-12-28) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -112,11 +111,11 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 #### > Sploitus (exploits & CVEs)
 
-- `2026-12-27` · [perfspill Android Kernel Exploit and Root Access Tool](https://sploitus.com/exploit?id=D7163128-BC23-5A7F-BAA1-8A0820CF7DDA&utm_source=rss&utm_medium=rss)
-- `2026-12-27` · [SonicWall SMA1000 wsproxy SSRF and Erlang RPC Exploit Tool](https://sploitus.com/exploit?id=7116F7D8-084A-5C51-9142-DBDDC906177D&utm_source=rss&utm_medium=rss)
-- `2026-12-27` · [cp41940 CVE-2026-41940 cPanel WHM Authentication Bypass Tool exploit](https://sploitus.com/exploit?id=BBEB729F-2D88-5B25-B66E-FC93D816F5C0&utm_source=rss&utm_medium=rss)
-- `2026-12-27` · [Browser Worker Script Implementing Arbitrary Read-Write Memory Prim...](https://sploitus.com/exploit?id=3A1902C4-171D-504F-8080-8490CA60DBED&utm_source=rss&utm_medium=rss)
-- `2026-12-26` · [Argo CD: Path Traversal exploit](https://sploitus.com/exploit?id=1DAYEXPLOIT:CVE-2026-159562&utm_source=rss&utm_medium=rss)
+- `2026-12-28` · [Feitai FileAccess Path Traversal Proof of Concept exploit](https://sploitus.com/exploit?id=6DC08601-0923-5BDD-92DF-88EB52837577&utm_source=rss&utm_medium=rss)
+- `2026-12-28` · [WPUF Nested Shortcode Bypass PoC for CVE-2026-135648 exploit](https://sploitus.com/exploit?id=BA16C8A1-0995-5412-8384-B3140C659B68&utm_source=rss&utm_medium=rss)
+- `2026-12-28` · [CVE-2026-160639 kubeconfig exec plugin RCE differential lab exploit](https://sploitus.com/exploit?id=4AEF7DE3-383F-52F3-BFC2-A953D265552C&utm_source=rss&utm_medium=rss)
+- `2026-12-28` · [PySilon Discord Bot-Based Remote Access Trojan Builder exploit](https://sploitus.com/exploit?id=CC54875E-D793-59E7-AC5A-8E197A652EC0&utm_source=rss&utm_medium=rss)
+- `2026-12-28` · [Aerospike UDF Remote Code Execution Exploit Scripts](https://sploitus.com/exploit?id=0AD14A13-8C3E-50E4-84D9-E9AE41C03316&utm_source=rss&utm_medium=rss)
 
 #### > [steipete](https://steipete.me/rss.xml)
 
@@ -160,7 +159,7 @@ motto : ship the agent you'd trust at 3am
 
 <!-- DYNAMIC:START -->
 
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="110" viewBox="0 0 820 110" style="background-color:#1a1b26;border:1px solid #15161e;border-radius:10px;font-family:Consolas,monospace;display:inline-block;"><text x="82" y="46" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="bold" fill="#9d7cd8">23</text><text x="82" y="68" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#565f89">followers</text><text x="246" y="46" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="bold" fill="#7aa2f7">72</text><text x="246" y="68" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#565f89">following</text><text x="410" y="46" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="bold" fill="#7dcfff">247</text><text x="410" y="68" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#565f89">repos</text><text x="574" y="46" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="bold" fill="#bb9af7">155</text><text x="574" y="68" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#565f89">stars</text><text x="738" y="46" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="bold" fill="#9ece6a">0</text><text x="738" y="68" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#565f89">commits</text><line x1="164" y1="10" x2="164" y2="110" stroke="#1a1b26" stroke-width="1"/><line x1="328" y1="10" x2="328" y2="110" stroke="#1a1b26" stroke-width="1"/><line x1="492" y1="10" x2="492" y2="110" stroke="#1a1b26" stroke-width="1"/><line x1="656" y1="10" x2="656" y2="110" stroke="#1a1b26" stroke-width="1"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="110" viewBox="0 0 820 110" style="background-color:#1a1b26;border:1px solid #15161e;border-radius:10px;font-family:Consolas,monospace;display:inline-block;"><text x="82" y="46" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="bold" fill="#9d7cd8">24</text><text x="82" y="68" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#565f89">followers</text><text x="246" y="46" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="bold" fill="#7aa2f7">72</text><text x="246" y="68" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#565f89">following</text><text x="410" y="46" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="bold" fill="#7dcfff">248</text><text x="410" y="68" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#565f89">repos</text><text x="574" y="46" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="bold" fill="#bb9af7">157</text><text x="574" y="68" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#565f89">stars</text><text x="738" y="46" text-anchor="middle" font-family="Consolas,monospace" font-size="24" font-weight="bold" fill="#9ece6a">0</text><text x="738" y="68" text-anchor="middle" font-family="Consolas,monospace" font-size="11" fill="#565f89">commits</text><line x1="164" y1="10" x2="164" y2="110" stroke="#1a1b26" stroke-width="1"/><line x1="328" y1="10" x2="328" y2="110" stroke="#1a1b26" stroke-width="1"/><line x1="492" y1="10" x2="492" y2="110" stroke="#1a1b26" stroke-width="1"/><line x1="656" y1="10" x2="656" y2="110" stroke="#1a1b26" stroke-width="1"/></svg>
 
 <!-- DYNAMIC:END -->
 
