@@ -78,9 +78,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-72-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-248-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-157-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-528-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-72-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-248-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-157-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-928-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-29 05:14 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-30 04:03 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -92,9 +92,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── AI-Account-Toolkit (Python, pushed 2026-12-29) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
-    ├── ai-daily-newsletter (Python, pushed 2026-12-29) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
-    └── anonymous99-Rise (?, pushed 2026-12-29) — personal profile · anonymous99-Rise
+    ├── AI-Account-Toolkit (Python, pushed 2026-12-30) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
+    ├── ai-daily-newsletter (Python, pushed 2026-12-30) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
+    └── anonymous99-Rise (?, pushed 2026-12-30) — personal profile · anonymous99-Rise
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -111,11 +111,11 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 #### > Sploitus (exploits & CVEs)
 
-- `2026-12-29` · [Ghostlock Android Kernel Exploit Framework and Profile Generator](https://sploitus.com/exploit?id=C260C4B2-B243-5E5C-92A1-5DE3E4034CA8&utm_source=rss&utm_medium=rss)
-- `2026-12-29` · [Adminer GHSA-ppcf-545x-q33p Pre-Auth RCE Proof of Concept exploit](https://sploitus.com/exploit?id=3C036A9C-FB19-5DFB-A929-0962D085729E&utm_source=rss&utm_medium=rss)
-- `2026-12-29` · [Adminer GHSA-ppcf-545x-q33p Pre-Auth RCE Proof of Concept exploit](https://sploitus.com/exploit?id=2970A43F-4009-5D18-B2A9-3568AFEA2C0E&utm_source=rss&utm_medium=rss)
-- `2026-12-28` · [Terminus iOS kernel read-write and remote-call exploit toolkit](https://sploitus.com/exploit?id=73191809-64DC-5A6B-9D08-19FB0F89D383&utm_source=rss&utm_medium=rss)
-- `2026-12-28` · [kTLS splice-based privilege escalation via su binary patching exploit](https://sploitus.com/exploit?id=B2A5FAB6-43DB-5809-897B-0D12DD7EC17C&utm_source=rss&utm_medium=rss)
+- `2026-12-30` · [XE CMS Widget Preview SQL Injection Proof of Concept exploit](https://sploitus.com/exploit?id=BF224D8F-3ACC-58D1-894E-04C0F2403483&utm_source=rss&utm_medium=rss)
+- `2026-12-30` · [moto-root Android kernel exploit toolkit with dirtywrap and dirtyfr...](https://sploitus.com/exploit?id=15572777-F4E6-55E6-B1EC-5B4D2E2AE0D8&utm_source=rss&utm_medium=rss)
+- `2026-12-30` · [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=1D72C472-1ADB-5661-97CE-6FC96BEC05E3&utm_source=rss&utm_medium=rss)
+- `2026-12-30` · [NOH Android kernel exploit and root escalation toolkit](https://sploitus.com/exploit?id=A16B1228-40D6-5BC0-B1C4-7043409A318C&utm_source=rss&utm_medium=rss)
+- `2026-12-29` · [Windows SharedSection memory zeroing proof of concept exploit](https://sploitus.com/exploit?id=0C5D505A-51BF-502D-87BF-80272B8FEE00&utm_source=rss&utm_medium=rss)
 
 #### > [steipete](https://steipete.me/rss.xml)
 
