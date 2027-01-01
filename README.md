@@ -78,9 +78,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-72-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-248-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-158-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-514-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-72-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-248-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-158-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-566-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2026-12-31 04:15 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2027-01-01 04:34 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -92,9 +92,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── AI-Account-Toolkit (Python, pushed 2026-12-31) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
-    ├── ai-daily-newsletter (Python, pushed 2026-12-31) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
-    └── github_monitor (HTML, pushed 2026-12-31) — 实时监控github上新增的cve、自定义关键词、安全工具更新、大佬仓库监控，并多渠道推送通知
+    ├── AI-Account-Toolkit (Python, pushed 2027-01-01) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
+    ├── ai-daily-newsletter (Python, pushed 2027-01-01) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
+    └── anonymous99-Rise (?, pushed 2027-01-01) — personal profile · anonymous99-Rise
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -111,11 +111,11 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 #### > Sploitus (exploits & CVEs)
 
-- `2026-12-31` · [Keycloak consent bypass and credential reset exploit script](https://sploitus.com/exploit?id=82ED9767-A208-58E8-95E4-ADC760DF7CDF&utm_source=rss&utm_medium=rss)
-- `2026-12-31` · [CVE-2026-114015 TLS MITM exploit with ARP spoofing](https://sploitus.com/exploit?id=ECF94318-05B3-5AFC-9EFE-1D575E47CD26&utm_source=rss&utm_medium=rss)
-- `2026-12-31` · [Amazon Dash Button firmware dump exploit proof of concept](https://sploitus.com/exploit?id=622ECE90-0D4E-575C-AF1B-54939C900E00&utm_source=rss&utm_medium=rss)
-- `2026-12-31` · [CIMD OAuth Authorization Code Hijack Attack Lab with Flask IdP exploit](https://sploitus.com/exploit?id=BF40D266-2D28-5353-9FFC-648DF2BACD06&utm_source=rss&utm_medium=rss)
-- `2026-12-31` · [phpxmlrpc: Deserialization exploit](https://sploitus.com/exploit?id=1DAYEXPLOIT:CVE-2026-160850&utm_source=rss&utm_medium=rss)
+- `2027-01-01` · [Dopamine iOS Jailbreak Tool for A12-A15 Devices exploit](https://sploitus.com/exploit?id=F013585A-8A66-5712-9CCE-51D6CD1BDC37&utm_source=rss&utm_medium=rss)
+- `2027-01-01` · [TrollStore iOS app installation and persistence toolkit exploit](https://sploitus.com/exploit?id=5A94D884-2322-51E6-8DBF-0460089D6277&utm_source=rss&utm_medium=rss)
+- `2027-01-01` · [Sony PRS-T2 e-reader USB exploit toolkit for root and APK installation](https://sploitus.com/exploit?id=128549FB-63D9-5037-B0FC-2F020CF17D17&utm_source=rss&utm_medium=rss)
+- `2027-01-01` · [Roku TCL TV kernel exploit chain and jailbreak toolkit](https://sploitus.com/exploit?id=961D9C3B-884D-5623-9F9B-4072741D8AF0&utm_source=rss&utm_medium=rss)
+- `2027-01-01` · [Android kernel exploit collection with Shizuku-based root deploymen...](https://sploitus.com/exploit?id=4E88588D-6863-56BE-B025-6B23E6FAD01A&utm_source=rss&utm_medium=rss)
 
 #### > [steipete](https://steipete.me/rss.xml)
 
