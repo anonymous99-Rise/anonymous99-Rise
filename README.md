@@ -78,9 +78,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 <div align="center">
 
-![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-72-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-248-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-158-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-566-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
+![followers](https://img.shields.io/badge/followers-24-8A2BE2?style=for-the-badge&logo=github&logoColor=white) ![following](https://img.shields.io/badge/following-72-FF6B35?style=for-the-badge&logo=github&logoColor=white) ![public_repos](https://img.shields.io/badge/repos-248-3178C6?style=for-the-badge&logo=github&logoColor=white) ![total_stars](https://img.shields.io/badge/stars-158-DC143C?style=for-the-badge&logo=github&logoColor=white) ![cve_24h](https://img.shields.io/badge/CVE_24h-214-D93B3B?style=for-the-badge&logo=commonvulnerabilitiesandexposures&logoColor=white)
 
-<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2027-01-01 04:34 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
+<sub>🤖 auto-refreshed by <code>profile-pulse.yml</code> · last pulse <code>2027-01-02 03:59 UTC</code> · <a href="commits/main/.github/workflows/profile-pulse.yml">history</a></sub>
 
 </div>
 <!-- DYNAMIC:END -->
@@ -92,9 +92,9 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 ```text
 [+] recent focus
-    ├── AI-Account-Toolkit (Python, pushed 2027-01-01) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
-    ├── ai-daily-newsletter (Python, pushed 2027-01-01) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
-    └── anonymous99-Rise (?, pushed 2027-01-01) — personal profile · anonymous99-Rise
+    ├── AI-Account-Toolkit (Python, pushed 2027-01-02) — 浴火重生|以后会在此更新。AI 账号注册与管理一站式工具集 | ChatGPT, Claude, Gemini, …
+    ├── ai-daily-newsletter (Python, pushed 2027-01-02) — AI Daily Newsletter - 聚合 25+ AI 信息源，每日生成 AI 新闻简报
+    └── anonymous99-Rise (?, pushed 2027-01-02) — personal profile · anonymous99-Rise
 
 [+] currently learning
     ├── langgraph deep dive — durable execution semantics
@@ -111,11 +111,11 @@ motto : ship the agent you'd trust at 3am
 <!-- DYNAMIC:START -->
 #### > Sploitus (exploits & CVEs)
 
-- `2027-01-01` · [Dopamine iOS Jailbreak Tool for A12-A15 Devices exploit](https://sploitus.com/exploit?id=F013585A-8A66-5712-9CCE-51D6CD1BDC37&utm_source=rss&utm_medium=rss)
-- `2027-01-01` · [TrollStore iOS app installation and persistence toolkit exploit](https://sploitus.com/exploit?id=5A94D884-2322-51E6-8DBF-0460089D6277&utm_source=rss&utm_medium=rss)
-- `2027-01-01` · [Sony PRS-T2 e-reader USB exploit toolkit for root and APK installation](https://sploitus.com/exploit?id=128549FB-63D9-5037-B0FC-2F020CF17D17&utm_source=rss&utm_medium=rss)
-- `2027-01-01` · [Roku TCL TV kernel exploit chain and jailbreak toolkit](https://sploitus.com/exploit?id=961D9C3B-884D-5623-9F9B-4072741D8AF0&utm_source=rss&utm_medium=rss)
-- `2027-01-01` · [Android kernel exploit collection with Shizuku-based root deploymen...](https://sploitus.com/exploit?id=4E88588D-6863-56BE-B025-6B23E6FAD01A&utm_source=rss&utm_medium=rss)
+- `2027-01-02` · [Qualcomm Adreno GPU exploit for Android kernel root escalation](https://sploitus.com/exploit?id=22BF9362-9914-5343-BE4E-604D17857CBC&utm_source=rss&utm_medium=rss)
+- `2027-01-02` · [Linux kernel exploit targeting RXRPC and network subsystems for pri...](https://sploitus.com/exploit?id=E83282AE-B703-5DEB-B51E-1551EB376EAE&utm_source=rss&utm_medium=rss)
+- `2027-01-02` · [Qualcomm TrustZone keymaster exploit and ROP gadget discovery toolkit](https://sploitus.com/exploit?id=44686BAE-B1B1-55FE-A85C-14E19E5E8241&utm_source=rss&utm_medium=rss)
+- `2027-01-02` · [BKQ-N49 Root Mini — Android exploit APK for CVE-99491 via Shizuku](https://sploitus.com/exploit?id=5A0F0B51-0C0F-5CA0-A00C-C173F67FD12F&utm_source=rss&utm_medium=rss)
+- `2027-01-02` · [BKQ-N49 Root Mini — Android kernel exploit app for CVE-99491 via Sh...](https://sploitus.com/exploit?id=EDA050C0-3E39-5495-A345-537CD39D1418&utm_source=rss&utm_medium=rss)
 
 #### > [steipete](https://steipete.me/rss.xml)
 
